@@ -1,16 +1,96 @@
-# flutter_application_1
+📦 Control de Inventario
 
-A new Flutter project.
+Aplicación móvil desarrollada en Flutter para el monitoreo y control de equipamiento mediante códigos de barras, con almacenamiento y gestión de información en una base de datos local.
 
-## Getting Started
+El objetivo de la app es facilitar el registro, la revisión y el seguimiento de activos de forma rápida y ordenada, especialmente en entornos con múltiples unidades, sectores u oficinas.
 
-This project is a starting point for a Flutter application.
+🚀 Funcionalidades principales
 
-A few resources to get you started if this is your first Flutter project:
+📷 Escaneo de códigos de barras
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🗂️ Registro de equipamiento en base de datos
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🏢 Organización por unidad, sector y oficina
+
+🔍 Consulta y revisión de inventario
+
+📊 Exportación de datos (CSV)
+
+🧭 Flujo guiado para control y validación de activos
+
+🛠️ Tecnologías utilizadas
+
+Flutter / Dart
+
+SQLite (almacenamiento local)
+
+Mobile Scanner (lectura de códigos de barras)
+
+Material Design
+
+Arquitectura modular por pantallas y modelos
+
+📱 Plataformas soportadas
+
+✅ Android
+
+⏳ iOS (estructura incluida, pendiente de pruebas finales)
+
+⏳ Web / Desktop (estructura generada por Flutter)
+
+⚙️ Instalación y ejecución
+
+Clonar el repositorio:
+
+git clone https://github.com/TUUSUARIO/control-de-inventario.git
+
+
+Entrar al proyecto:
+
+cd control-de-inventario
+
+
+Obtener dependencias:
+
+flutter pub get
+
+
+Ejecutar la aplicación:
+
+flutter run
+
+📂 Estructura del proyecto
+lib/
+ ├── database/     # Acceso y lógica de base de datos
+ ├── models/       # Modelos de datos
+ ├── screens/      # Pantallas de la aplicación
+
+🔐 Seguridad y buenas prácticas
+
+✔️ Análisis estático (flutter analyze, dart analyze)
+
+✔️ Escaneo de secretos con gitleaks
+
+✔️ Exclusión de archivos sensibles mediante .gitignore
+
+✔️ Uso seguro de BuildContext en operaciones async
+
+🧩 Estado del proyecto
+
+🟡 En desarrollo
+
+Próximas mejoras previstas:
+
+Sincronización remota
+
+Historial de movimientos
+
+Exportaciones avanzadas
+
+Gestión de usuarios/roles
+
+👨‍💻 Autor
+
+Joaquín González
+Desarrollador Full Stack / Flutter
+📍 Uruguay
