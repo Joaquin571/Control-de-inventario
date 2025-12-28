@@ -1,0 +1,75 @@
+﻿# =========================
+# Flutter / Dart
+# =========================
+.dart_tool/
+.packages
+.pub/
+build/
+*.log
+
+# Coverage
+coverage/
+
+# =========================
+# IDEs / Editors
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Android
+# =========================
+android/.gradle/
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+
+# Signing / keys (NO subir nunca)
+*.jks
+*.keystore
+android/key.properties
+
+# =========================
+# iOS / macOS
+# =========================
+ios/Flutter/ephemeral/
+ios/.symlinks/
+ios/Pods/
+ios/.generated/
+ios/Runner/GeneratedPluginRegistrant.*
+
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/.generated/
+
+# Xcode
+**/*.xcuserstate
+**/*.xcuserdata/
+**/*.moved-aside
+**/*.pbxuser
+**/*.mode1v3
+**/*.mode2v3
+**/*.perspectivev3
+**/*.hmap
+**/.DS_Store
+
+# =========================
+# Windows / Linux
+# =========================
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# =========================
+# Web
+# =========================
+web/.dart_tool/
+web/build/
+
+# =========================
+# Env / secrets
+# =========================
+.env
+.env.*
+*.pem
+*.key
+secrets/

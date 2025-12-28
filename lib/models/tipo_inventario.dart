@@ -1,0 +1,4 @@
+enum TipoInventario {
+  mobiliario,
+  it,
+}
